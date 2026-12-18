@@ -1,16 +1,16 @@
-# 이솝 마인드맵
+# 클레버 마인드맵
 
 책 쓰는 사람을 위한 마인드맵 앱 (Windows)
 
 ## 다운로드
 
-[**최신 버전 받기 (Windows)**](https://github.com/Leesoph3977/leesoph-mindmap/releases/latest/download/Leesoph-Mindmap-Setup.exe)
+[**최신 버전 받기 (Windows)**](https://github.com/Leesoph3977/clever-mindmap/releases/latest/download/Clever-Mindmap-Setup.exe)
 
-모든 버전은 [Releases](https://github.com/Leesoph3977/leesoph-mindmap/releases)에서 볼 수 있어요.
+모든 버전은 [Releases](https://github.com/Leesoph3977/clever-mindmap/releases)에서 볼 수 있어요.
 
 ## 설치 방법
 
-1. 위 링크에서 `Leesoph-Mindmap-Setup.exe`를 받아 실행해요.
+1. 위 링크에서 `Clever-Mindmap-Setup.exe`를 받아 실행해요.
 2. "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 눌러요.
    아직 코드 서명을 하지 않은 베타 버전이라 뜨는 안내예요.
 3. 설치할 사용자와 폴더를 고르고 설치를 마쳐요.
@@ -26,4 +26,4 @@
 
 ## 상태
 
-베타 버전이에요. 문제나 제안은 [Issues](https://github.com/Leesoph3977/leesoph-mindmap/issues)에 남겨 주세요.
+베타 버전이에요. 문제나 제안은 [Issues](https://github.com/Leesoph3977/clever-mindmap/issues)에 남겨 주세요.
